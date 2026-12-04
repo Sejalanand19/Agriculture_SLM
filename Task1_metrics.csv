@@ -1,0 +1,9 @@
+Dataset,Metric,Value
+Clean test,Crop accuracy,0.6632
+Clean test,Crop macro-F1,0.2064
+Clean test,Category accuracy,0.7014
+Clean test,Category macro-F1,0.3692
+Original test,Crop accuracy,0.712
+Original test,Crop macro-F1,0.1938
+Original test,Category accuracy,0.7397
+Original test,Category macro-F1,0.3558

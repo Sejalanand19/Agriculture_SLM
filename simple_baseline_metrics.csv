@@ -1,0 +1,3 @@
+Task,Baseline,Majority_Prediction,Test_Rows,Accuracy,Macro_F1
+Crop,Majority Class,Others,87919,0.40917207884530077,0.0013411707103512867
+Category,Majority Class,Others,87919,0.40789817900567565,0.02519316197646404
